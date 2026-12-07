@@ -1,0 +1,38 @@
+# Variables d'environnement et secrets
+.env
+*.env
+.env.*
+
+# Données générées par le backend (CSV, chromedriver.log, etc.)
+backend/data/
+data/
+
+# Fichiers de logs
+*.log
+*_log.txt
+scraper_log.txt
+email_checker_log.txt
+email_log.txt
+
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# Divers / IDE / OS
+.dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

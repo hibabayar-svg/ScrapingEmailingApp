@@ -1,0 +1,72 @@
+.scraper-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f4f4f9;
+}
+
+.scraper-container h1 {
+  color: #1c0ea5;
+  margin-bottom: 1rem;
+}
+
+.scraper-container h3 {
+  color: #333;
+  margin: 2rem 0 1rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-group input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.input-group button, .scraper-container button {
+  padding: 0.75rem;
+  background-color: #40e0d0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.input-group button:hover, .scraper-container button:hover {
+  background-color: #3cc4b4;
+}
+
+.query-display {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.query-display input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.message {
+  margin: 1rem 0;
+  color: #333;
+}
+
+.loading-icon {
+  width: 20px;
+  height: 20px;
+}
